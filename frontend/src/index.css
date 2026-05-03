@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+  background: #f8fbff;
+  font-family: "IBM Plex Sans", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f8fbff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.card-grid {
+  @apply grid gap-5 md:grid-cols-2 xl:grid-cols-4;
+}
+
+.workflow-form {
+  @apply grid gap-4 md:grid-cols-2;
+}
+
+.input-shell {
+  @apply w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition focus:border-cyan-500 focus:ring-4 focus:ring-cyan-100;
+}
